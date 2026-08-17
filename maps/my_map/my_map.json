@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "my_map",
+  "staticGeometry": [],
+  "collisionGeometry": {
+    "planes": [],
+    "boxes": [],
+    "triangles": []
+  },
+  "bonusRegions": []
+}

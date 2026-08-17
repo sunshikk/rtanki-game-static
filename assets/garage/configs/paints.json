@@ -1,0 +1,2933 @@
+{
+  "paint_items": [
+    {
+      "id": 10000,
+      "description": {
+        "name": "Зелёная",
+        "description": "Краска «Зелёная»."
+      },
+      "item_info": {
+        "position": 0,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/green/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10000
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/green/image.jpg",
+      "paint_id": "green",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10001,
+      "description": {
+        "name": "Красная",
+        "description": "Краска «Красная»."
+      },
+      "item_info": {
+        "position": 1,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/red/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10001
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/red/image.jpg",
+      "paint_id": "red",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10002,
+      "description": {
+        "name": "Синяя",
+        "description": "Краска «Синяя»."
+      },
+      "item_info": {
+        "position": 2,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/blue/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10002
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/blue/image.jpg",
+      "paint_id": "blue",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10003,
+      "description": {
+        "name": "Оранжевая",
+        "description": "Краска «Оранжевая»."
+      },
+      "item_info": {
+        "position": 3,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/orange/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10003
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/orange/image.jpg",
+      "paint_id": "orange",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10004,
+      "description": {
+        "name": "Белая",
+        "description": "Краска «Белая»."
+      },
+      "item_info": {
+        "position": 4,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/white/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10004
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/white/image.jpg",
+      "paint_id": "white",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10005,
+      "description": {
+        "name": "Чёрная",
+        "description": "Краска «Чёрная»."
+      },
+      "item_info": {
+        "position": 5,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/black/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10005
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/black/image.jpg",
+      "paint_id": "black",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10006,
+      "description": {
+        "name": "Алая",
+        "description": "Краска «Алая»."
+      },
+      "item_info": {
+        "position": 6,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/redl/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10006
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/redl/image.jpg",
+      "paint_id": "redl",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10007,
+      "description": {
+        "name": "Амелия",
+        "description": "Краска «Амелия»."
+      },
+      "item_info": {
+        "position": 7,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/amilia/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10007
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/amilia/image.jpg",
+      "paint_id": "amilia",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10008,
+      "description": {
+        "name": "Анубис",
+        "description": "Краска «Анубис»."
+      },
+      "item_info": {
+        "position": 8,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/anubis/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10008
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/anubis/image.jpg",
+      "paint_id": "anubis",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10009,
+      "description": {
+        "name": "Араб",
+        "description": "Краска «Араб»."
+      },
+      "item_info": {
+        "position": 9,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/arab/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10009
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/arab/image.jpg",
+      "paint_id": "arab",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10010,
+      "description": {
+        "name": "Бархан",
+        "description": "Краска «Бархан»."
+      },
+      "item_info": {
+        "position": 10,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/barkhan/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10010
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/barkhan/image.jpg",
+      "paint_id": "barkhan",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10011,
+      "description": {
+        "name": "Блик",
+        "description": "Краска «Блик»."
+      },
+      "item_info": {
+        "position": 11,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/blink/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10011
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/blink/image.jpg",
+      "paint_id": "blink",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10012,
+      "description": {
+        "name": "Болото",
+        "description": "Краска «Болото»."
+      },
+      "item_info": {
+        "position": 12,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/marsh/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10012
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/marsh/image.jpg",
+      "paint_id": "marsh",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10013,
+      "description": {
+        "name": "Ведьма",
+        "description": "Краска «Ведьма»."
+      },
+      "item_info": {
+        "position": 13,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/witch/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10013
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/witch/image.jpg",
+      "paint_id": "witch",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10014,
+      "description": {
+        "name": "Вирус",
+        "description": "Краска «Вирус»."
+      },
+      "item_info": {
+        "position": 14,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/virus/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10014
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/virus/image.jpg",
+      "paint_id": "virus",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10015,
+      "description": {
+        "name": "Властелин",
+        "description": "Краска «Властелин»."
+      },
+      "item_info": {
+        "position": 15,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/vlastelin/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10015
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/vlastelin/image.jpg",
+      "paint_id": "vlastelin",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10016,
+      "description": {
+        "name": "Всплеск",
+        "description": "Краска «Всплеск»."
+      },
+      "item_info": {
+        "position": 16,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/outburst/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10016
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/outburst/image.jpg",
+      "paint_id": "outburst",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10017,
+      "description": {
+        "name": "Вспышка",
+        "description": "Краска «Вспышка»."
+      },
+      "item_info": {
+        "position": 17,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/flash/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10017
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/flash/image.jpg",
+      "paint_id": "flash",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10018,
+      "description": {
+        "name": "Вундеркинд",
+        "description": "Краска «Вундеркинд»."
+      },
+      "item_info": {
+        "position": 18,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/prodigy/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10018
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/prodigy/image.jpg",
+      "paint_id": "prodigy",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10019,
+      "description": {
+        "name": "Галактика",
+        "description": "Краска «Галактика»."
+      },
+      "item_info": {
+        "position": 19,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/galaxy/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10019
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/galaxy/image.jpg",
+      "paint_id": "galaxy",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10020,
+      "description": {
+        "name": "Гелиос",
+        "description": "Краска «Гелиос»."
+      },
+      "item_info": {
+        "position": 20,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/helios/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10020
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/helios/image.jpg",
+      "paint_id": "helios",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10021,
+      "description": {
+        "name": "Гинга",
+        "description": "Краска «Гинга»."
+      },
+      "item_info": {
+        "position": 21,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/ginga/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10021
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/ginga/image.jpg",
+      "paint_id": "ginga",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10022,
+      "description": {
+        "name": "Гирлянда",
+        "description": "Краска «Гирлянда»."
+      },
+      "item_info": {
+        "position": 22,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/garland/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10022
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/garland/image.jpg",
+      "paint_id": "garland",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10023,
+      "description": {
+        "name": "Глина",
+        "description": "Краска «Глина»."
+      },
+      "item_info": {
+        "position": 23,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/clay/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10023
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/clay/image.jpg",
+      "paint_id": "clay",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10024,
+      "description": {
+        "name": "Гроза",
+        "description": "Краска «Гроза»."
+      },
+      "item_info": {
+        "position": 24,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/thunderstorm/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10024
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/thunderstorm/image.jpg",
+      "paint_id": "thunderstorm",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10025,
+      "description": {
+        "name": "Грязь",
+        "description": "Краска «Грязь»."
+      },
+      "item_info": {
+        "position": 25,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/dirt/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10025
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/dirt/image.jpg",
+      "paint_id": "dirt",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10026,
+      "description": {
+        "name": "Дима",
+        "description": "Краска «Дима»."
+      },
+      "item_info": {
+        "position": 26,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/dima/image.jpg"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10026
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/dima/image.jpg",
+      "paint_id": "dima",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10027,
+      "description": {
+        "name": "Дракон",
+        "description": "Краска «Дракон»."
+      },
+      "item_info": {
+        "position": 27,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/dragon/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10027
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/dragon/image.jpg",
+      "paint_id": "dragon",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10028,
+      "description": {
+        "name": "Друг",
+        "description": "Краска «Друг»."
+      },
+      "item_info": {
+        "position": 28,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/drug/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10028
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/drug/image.jpg",
+      "paint_id": "drug",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10029,
+      "description": {
+        "name": "Дымзавеса",
+        "description": "Краска «Дымзавеса»."
+      },
+      "item_info": {
+        "position": 29,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/smokescreen/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10029
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/smokescreen/image.jpg",
+      "paint_id": "smokescreen",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10030,
+      "description": {
+        "name": "Евро 2012",
+        "description": "Краска «Евро 2012»."
+      },
+      "item_info": {
+        "position": 30,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/euro2012/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10030
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/euro2012/image.jpg",
+      "paint_id": "euro2012",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10031,
+      "description": {
+        "name": "Зевс",
+        "description": "Краска «Зевс»."
+      },
+      "item_info": {
+        "position": 31,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/zeus/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10031
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/zeus/image.jpg",
+      "paint_id": "zeus",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10032,
+      "description": {
+        "name": "Иглы",
+        "description": "Краска «Иглы»."
+      },
+      "item_info": {
+        "position": 32,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/needles/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10032
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/needles/image.jpg",
+      "paint_id": "needles",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10033,
+      "description": {
+        "name": "Изумруд",
+        "description": "Краска «Изумруд»."
+      },
+      "item_info": {
+        "position": 33,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/izumurud/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10033
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/izumurud/image.jpg",
+      "paint_id": "izumurud",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10034,
+      "description": {
+        "name": "Инферно",
+        "description": "Краска «Инферно»."
+      },
+      "item_info": {
+        "position": 34,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/inferno/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10034
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/inferno/image.jpg",
+      "paint_id": "inferno",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10035,
+      "description": {
+        "name": "Ирбис",
+        "description": "Краска «Ирбис»."
+      },
+      "item_info": {
+        "position": 35,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/irbis/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10035
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/irbis/image.jpg",
+      "paint_id": "irbis",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10036,
+      "description": {
+        "name": "Искра",
+        "description": "Краска «Искра»."
+      },
+      "item_info": {
+        "position": 36,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/spark/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10036
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/spark/image.jpg",
+      "paint_id": "spark",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10037,
+      "description": {
+        "name": "Камень",
+        "description": "Краска «Камень»."
+      },
+      "item_info": {
+        "position": 37,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/rock/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10037
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/rock/image.jpg",
+      "paint_id": "rock",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10038,
+      "description": {
+        "name": "Карбон",
+        "description": "Краска «Карбон»."
+      },
+      "item_info": {
+        "position": 38,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/carbon/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10038
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/carbon/image.jpg",
+      "paint_id": "carbon",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10039,
+      "description": {
+        "name": "Кедр",
+        "description": "Краска «Кедр»."
+      },
+      "item_info": {
+        "position": 39,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/kedr/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10039
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/kedr/image.jpg",
+      "paint_id": "kedr",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10040,
+      "description": {
+        "name": "Кислота",
+        "description": "Краска «Кислота»."
+      },
+      "item_info": {
+        "position": 40,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/acid/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10040
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/acid/image.jpg",
+      "paint_id": "acid",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10041,
+      "description": {
+        "name": "Космос",
+        "description": "Краска «Космос»."
+      },
+      "item_info": {
+        "position": 41,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/space/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10041
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/space/image.jpg",
+      "paint_id": "space",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10042,
+      "description": {
+        "name": "Кошмар",
+        "description": "Краска «Кошмар»."
+      },
+      "item_info": {
+        "position": 42,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/nightmare/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10042
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/nightmare/image.jpg",
+      "paint_id": "nightmare",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10043,
+      "description": {
+        "name": "Крио",
+        "description": "Краска «Крио»."
+      },
+      "item_info": {
+        "position": 43,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/krio/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10043
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/krio/image.jpg",
+      "paint_id": "krio",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10044,
+      "description": {
+        "name": "Лава",
+        "description": "Краска «Лава»."
+      },
+      "item_info": {
+        "position": 44,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/lava/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10044
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/lava/image.jpg",
+      "paint_id": "lava",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10045,
+      "description": {
+        "name": "Лесник",
+        "description": "Краска «Лесник»."
+      },
+      "item_info": {
+        "position": 45,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/forester/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10045
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/forester/image.jpg",
+      "paint_id": "forester",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10046,
+      "description": {
+        "name": "Луноход",
+        "description": "Краска «Луноход»."
+      },
+      "item_info": {
+        "position": 46,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/moonwalker/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10046
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/moonwalker/image.jpg",
+      "paint_id": "moonwalker",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10047,
+      "description": {
+        "name": "Лучший помощник",
+        "description": "Краска «Лучший помощник»."
+      },
+      "item_info": {
+        "position": 47,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/besthelper/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10047
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/besthelper/image.jpg",
+      "paint_id": "besthelper",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10048,
+      "description": {
+        "name": "Марин",
+        "description": "Краска «Марин»."
+      },
+      "item_info": {
+        "position": 48,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/marine/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10048
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/marine/image.jpg",
+      "paint_id": "marine",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10049,
+      "description": {
+        "name": "Матрица",
+        "description": "Краска «Матрица»."
+      },
+      "item_info": {
+        "position": 49,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/matrix/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10049
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/matrix/image.jpg",
+      "paint_id": "matrix",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10050,
+      "description": {
+        "name": "Металлик",
+        "description": "Краска «Металлик»."
+      },
+      "item_info": {
+        "position": 50,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/metallic/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10050
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/metallic/image.jpg",
+      "paint_id": "metallic",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10051,
+      "description": {
+        "name": "Метель",
+        "description": "Краска «Метель»."
+      },
+      "item_info": {
+        "position": 51,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/blizzard/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10051
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/blizzard/image.jpg",
+      "paint_id": "blizzard",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10052,
+      "description": {
+        "name": "Модератор",
+        "description": "Краска «Модератор»."
+      },
+      "item_info": {
+        "position": 52,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/moderator/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10052
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/moderator/image.jpg",
+      "paint_id": "moderator",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10053,
+      "description": {
+        "name": "Мэри",
+        "description": "Краска «Мэри»."
+      },
+      "item_info": {
+        "position": 53,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/mary/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10053
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/mary/image.jpg",
+      "paint_id": "mary",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10054,
+      "description": {
+        "name": "Наблюдатель",
+        "description": "Краска «Наблюдатель»."
+      },
+      "item_info": {
+        "position": 54,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/spectator/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10054
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/spectator/image.jpg",
+      "paint_id": "spectator",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10055,
+      "description": {
+        "name": "Нефрит",
+        "description": "Краска «Нефрит»."
+      },
+      "item_info": {
+        "position": 55,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/nefrit/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10055
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/nefrit/image.jpg",
+      "paint_id": "nefrit",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10056,
+      "description": {
+        "name": "Новый год 2020",
+        "description": "Краска «Новый год 2020»."
+      },
+      "item_info": {
+        "position": 56,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/newyear2020/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10056
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/newyear2020/image.jpg",
+      "paint_id": "newyear2020",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10057,
+      "description": {
+        "name": "Новый год 2021",
+        "description": "Краска «Новый год 2021»."
+      },
+      "item_info": {
+        "position": 57,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/newyear2021/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10057
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/newyear2021/image.jpg",
+      "paint_id": "newyear2021",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10058,
+      "description": {
+        "name": "Ночной город",
+        "description": "Краска «Ночной город»."
+      },
+      "item_info": {
+        "position": 58,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/nightcity/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10058
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/nightcity/image.jpg",
+      "paint_id": "nightcity",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10059,
+      "description": {
+        "name": "Панк",
+        "description": "Краска «Панк»."
+      },
+      "item_info": {
+        "position": 59,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/punk/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10059
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/punk/image.jpg",
+      "paint_id": "punk",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10060,
+      "description": {
+        "name": "Паук",
+        "description": "Краска «Паук»."
+      },
+      "item_info": {
+        "position": 60,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/spid/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10060
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/spid/image.jpg",
+      "paint_id": "spid",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10061,
+      "description": {
+        "name": "Песчаник",
+        "description": "Краска «Песчаник»."
+      },
+      "item_info": {
+        "position": 61,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/standstone/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10061
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/standstone/image.jpg",
+      "paint_id": "standstone",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10062,
+      "description": {
+        "name": "Питон",
+        "description": "Краска «Питон»."
+      },
+      "item_info": {
+        "position": 62,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/python/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10062
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/python/image.jpg",
+      "paint_id": "python",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10063,
+      "description": {
+        "name": "Пламя",
+        "description": "Краска «Пламя»."
+      },
+      "item_info": {
+        "position": 63,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/flame/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10063
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/flame/image.jpg",
+      "paint_id": "flame",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10064,
+      "description": {
+        "name": "Плексус",
+        "description": "Краска «Плексус»."
+      },
+      "item_info": {
+        "position": 64,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/plexus/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10064
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/plexus/image.jpg",
+      "paint_id": "plexus",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10065,
+      "description": {
+        "name": "Поток",
+        "description": "Краска «Поток»."
+      },
+      "item_info": {
+        "position": 65,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/flow/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10065
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/flow/image.jpg",
+      "paint_id": "flow",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10066,
+      "description": {
+        "name": "Праздник",
+        "description": "Краска «Праздник»."
+      },
+      "item_info": {
+        "position": 66,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/holiday/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10066
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/holiday/image.jpg",
+      "paint_id": "holiday",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10067,
+      "description": {
+        "name": "Прибой",
+        "description": "Краска «Прибой»."
+      },
+      "item_info": {
+        "position": 67,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/surf/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10067
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/surf/image.jpg",
+      "paint_id": "surf",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10068,
+      "description": {
+        "name": "Репортёр",
+        "description": "Краска «Репортёр»."
+      },
+      "item_info": {
+        "position": 68,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/reporter/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10068
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/reporter/image.jpg",
+      "paint_id": "reporter",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10069,
+      "description": {
+        "name": "Ржавчина",
+        "description": "Краска «Ржавчина»."
+      },
+      "item_info": {
+        "position": 69,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/rust/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10069
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/rust/image.jpg",
+      "paint_id": "rust",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10070,
+      "description": {
+        "name": "Роджер",
+        "description": "Краска «Роджер»."
+      },
+      "item_info": {
+        "position": 70,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/roger/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10070
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/roger/image.jpg",
+      "paint_id": "roger",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10071,
+      "description": {
+        "name": "Розовый кварц",
+        "description": "Краска «Розовый кварц»."
+      },
+      "item_info": {
+        "position": 71,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/rosequartz/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10071
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/rosequartz/image.jpg",
+      "paint_id": "rosequartz",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10072,
+      "description": {
+        "name": "С любовью",
+        "description": "Краска «С любовью»."
+      },
+      "item_info": {
+        "position": 72,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/with_love/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10072
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/with_love/image.jpg",
+      "paint_id": "with_love",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10073,
+      "description": {
+        "name": "Саванна",
+        "description": "Краска «Саванна»."
+      },
+      "item_info": {
+        "position": 73,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/savanna/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10073
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/savanna/image.jpg",
+      "paint_id": "savanna",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10074,
+      "description": {
+        "name": "Сафари",
+        "description": "Краска «Сафари»."
+      },
+      "item_info": {
+        "position": 74,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/safari/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10074
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/safari/image.jpg",
+      "paint_id": "safari",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10075,
+      "description": {
+        "name": "Свинец",
+        "description": "Краска «Свинец»."
+      },
+      "item_info": {
+        "position": 75,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/lead/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10075
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/lead/image.jpg",
+      "paint_id": "lead",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10076,
+      "description": {
+        "name": "Сердцебиение",
+        "description": "Краска «Сердцебиение»."
+      },
+      "item_info": {
+        "position": 76,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/heartbeat/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10076
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/heartbeat/image.jpg",
+      "paint_id": "heartbeat",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10077,
+      "description": {
+        "name": "Синий луч",
+        "description": "Краска «Синий луч»."
+      },
+      "item_info": {
+        "position": 77,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/blueray/image.jpg"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10077
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/blueray/image.jpg",
+      "paint_id": "blueray",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10078,
+      "description": {
+        "name": "Сияние",
+        "description": "Краска «Сияние»."
+      },
+      "item_info": {
+        "position": 78,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/radiance/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10078
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/radiance/image.jpg",
+      "paint_id": "radiance",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10079,
+      "description": {
+        "name": "Спектр",
+        "description": "Краска «Спектр»."
+      },
+      "item_info": {
+        "position": 79,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/spectr/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10079
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/spectr/image.jpg",
+      "paint_id": "spectr",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10080,
+      "description": {
+        "name": "Тайга",
+        "description": "Краска «Тайга»."
+      },
+      "item_info": {
+        "position": 80,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/taiga/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10080
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/taiga/image.jpg",
+      "paint_id": "taiga",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10081,
+      "description": {
+        "name": "Творец",
+        "description": "Краска «Творец»."
+      },
+      "item_info": {
+        "position": 81,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/creator/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10081
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/creator/image.jpg",
+      "paint_id": "creator",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10083,
+      "description": {
+        "name": "Тина",
+        "description": "Краска «Тина»."
+      },
+      "item_info": {
+        "position": 83,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/tina/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10083
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/tina/image.jpg",
+      "paint_id": "tina",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10084,
+      "description": {
+        "name": "Тотем",
+        "description": "Краска «Тотем»."
+      },
+      "item_info": {
+        "position": 84,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/tot/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10084
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/tot/image.jpg",
+      "paint_id": "tot",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10085,
+      "description": {
+        "name": "Треугольники",
+        "description": "Краска «Треугольники»."
+      },
+      "item_info": {
+        "position": 85,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/triangles/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10085
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/triangles/image.jpg",
+      "paint_id": "triangles",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10086,
+      "description": {
+        "name": "Тундра",
+        "description": "Краска «Тундра»."
+      },
+      "item_info": {
+        "position": 86,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/tundra/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10086
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/tundra/image.jpg",
+      "paint_id": "tundra",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10087,
+      "description": {
+        "name": "Тыквы",
+        "description": "Краска «Тыквы»."
+      },
+      "item_info": {
+        "position": 87,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/pumpkins/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10087
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/pumpkins/image.jpg",
+      "paint_id": "pumpkins",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10088,
+      "description": {
+        "name": "Урбан",
+        "description": "Краска «Урбан»."
+      },
+      "item_info": {
+        "position": 88,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/urban/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10088
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/urban/image.jpg",
+      "paint_id": "urban",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10089,
+      "description": {
+        "name": "Феникс",
+        "description": "Краска «Феникс»."
+      },
+      "item_info": {
+        "position": 89,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/phenix/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10089
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/phenix/image.jpg",
+      "paint_id": "phenix",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10090,
+      "description": {
+        "name": "Флора",
+        "description": "Краска «Флора»."
+      },
+      "item_info": {
+        "position": 90,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/flora/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10090
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/flora/image.jpg",
+      "paint_id": "flora",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10091,
+      "description": {
+        "name": "Хохлома",
+        "description": "Краска «Хохлома»."
+      },
+      "item_info": {
+        "position": 91,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/khokhloma/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10091
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/khokhloma/image.jpg",
+      "paint_id": "khokhloma",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10092,
+      "description": {
+        "name": "Хэллоуин 2020",
+        "description": "Краска «Хэллоуин 2020»."
+      },
+      "item_info": {
+        "position": 92,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/halloween2020/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10092
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/halloween2020/image.jpg",
+      "paint_id": "halloween2020",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10093,
+      "description": {
+        "name": "Цветы",
+        "description": "Краска «Цветы»."
+      },
+      "item_info": {
+        "position": 93,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/flowers/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10093
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/flowers/image.jpg",
+      "paint_id": "flowers",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10094,
+      "description": {
+        "name": "Цифра",
+        "description": "Краска «Цифра»."
+      },
+      "item_info": {
+        "position": 94,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/digital/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10094
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/digital/image.jpg",
+      "paint_id": "digital",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10095,
+      "description": {
+        "name": "Чемпион",
+        "description": "Краска «Чемпион»."
+      },
+      "item_info": {
+        "position": 95,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/champion/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10095
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/champion/image.jpg",
+      "paint_id": "champion",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10096,
+      "description": {
+        "name": "Чужой",
+        "description": "Краска «Чужой»."
+      },
+      "item_info": {
+        "position": 96,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/foreign/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10096
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/foreign/image.jpg",
+      "paint_id": "foreign",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10097,
+      "description": {
+        "name": "Шелест",
+        "description": "Краска «Шелест»."
+      },
+      "item_info": {
+        "position": 97,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/rustle/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10097
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/rustle/image.jpg",
+      "paint_id": "rustle",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10098,
+      "description": {
+        "name": "Шторм",
+        "description": "Краска «Шторм»."
+      },
+      "item_info": {
+        "position": 98,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/storm/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10098
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/storm/image.jpg",
+      "paint_id": "storm",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10099,
+      "description": {
+        "name": "Электра",
+        "description": "Краска «Электра»."
+      },
+      "item_info": {
+        "position": 99,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/electra/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10099
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/electra/image.jpg",
+      "paint_id": "electra",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10100,
+      "description": {
+        "name": "Яблоко",
+        "description": "Краска «Яблоко»."
+      },
+      "item_info": {
+        "position": 100,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/apple/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10100
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/apple/image.jpg",
+      "paint_id": "apple",
+      "properties": [],
+      "upgradable_property_datas": []
+    },
+    {
+      "id": 10101,
+      "description": {
+        "name": "Ягуар",
+        "description": "Краска «Ягуар»."
+      },
+      "item_info": {
+        "position": 101,
+        "min_rank": 1,
+        "max_rank": 31,
+        "preview_image": "/assets/tanki/paints/jaguar/preview.png"
+      },
+      "discount": {
+        "discount": 0,
+        "discount_image": ""
+      },
+      "modification": {
+        "modification_index": 0,
+        "base_item_id": 10101
+      },
+      "item_category": "color",
+      "price": 0,
+      "data_owner_id": 13,
+      "class_name": "paint_item_class",
+      "coloring": "/assets/tanki/paints/jaguar/image.jpg",
+      "paint_id": "jaguar",
+      "properties": [],
+      "upgradable_property_datas": []
+    }
+  ]
+}

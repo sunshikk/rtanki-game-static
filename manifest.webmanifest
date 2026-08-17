@@ -1,0 +1,9 @@
+{
+  "name": "Tanki Online Web",
+  "short_name": "Tanki",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#111820",
+  "theme_color": "#111820",
+  "orientation": "landscape"
+}

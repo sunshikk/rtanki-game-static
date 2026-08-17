@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "maps": [
+    {
+      "id": "my_map",
+      "file": "my_map/my_map.json",
+      "title": "Моя карта (пустая)",
+      "modes": ["DM"]
+    },
+    {
+      "id": "sandbox",
+      "file": "sandbox/sandbox.json",
+      "title": "Sandbox",
+      "modes": ["DM", "CTF"]
+    },
+    {
+      "id": "bobruysk",
+      "file": "bobruysk/bobruysk.json",
+      "title": "Bobruysk",
+      "modes": ["DM", "CTF"]
+    },
+    {
+      "id": "sandbox_night",
+      "file": "sandbox_night/sandbox_night.json",
+      "title": "Sandbox (Night)",
+      "modes": ["DM", "CTF"]
+    },
+    {
+      "id": "sandbox_cosmos",
+      "file": "sandbox_cosmos/sandbox_cosmos.json",
+      "title": "Sandbox (Cosmos)",
+      "modes": ["DM", "CTF"]
+    },
+    {
+      "id": "bobruysk_cosmos",
+      "file": "bobruysk_cosmos/bobruysk_cosmos.json",
+      "title": "Bobruysk (Cosmos)",
+      "modes": ["DM", "CTF"]
+    },
+    {
+      "id": "bobruysk_night",
+      "file": "bobruysk_night/bobruysk_night.json",
+      "title": "Bobruysk (Night)",
+      "modes": ["DM", "CTF"]
+    }
+  ]
+}

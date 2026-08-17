@@ -1,0 +1,13 @@
+{
+  "fence_ci.glb": "outfence.jpg",
+  "fence_co.glb": "outfence.jpg",
+  "fence_l.glb": "outfence.jpg",
+  "fence_s.glb": "outfence.jpg",
+  "wallbig.glb": "fence512.jpg",
+  "wallbn.glb": "fence512.jpg",
+  "wallbs.glb": "fence512.jpg",
+  "wallcon.glb": "fence512.jpg",
+  "wallend.glb": "fence512.jpg",
+  "walllit.glb": "fence512.jpg",
+  "walltr.glb": "fence512.jpg"
+}

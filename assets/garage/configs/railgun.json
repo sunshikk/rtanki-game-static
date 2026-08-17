@@ -1,0 +1,21 @@
+{
+  "id": "railgun_m0",
+  "baseItemId": "railgun",
+  "sourceName": "Railgun",
+  "displayName": "Рельса",
+  "type": "weapon",
+  "modificationIndex": 0,
+  "rankId": 3,
+  "price": 1000,
+  "previewImage": "/assets/garage/turrets/railgun/m0.png",
+  "model": "/assets/tanki/turrets/railgun/m0/turret.glb",
+  "properties": [
+    { "initial_value": 1100, "final_value": 1100, "item_property": "railgun_charge_time" },
+    { "initial_value": 0.8, "final_value": 0.8, "item_property": "railgun_weakening_coeff" },
+    { "initial_value": 3300, "final_value": 3300, "item_property": "weapon_reload_time" },
+    { "initial_value": 450, "final_value": 450, "item_property": "damage_from" },
+    { "initial_value": 450, "final_value": 450, "item_property": "damage_to" },
+    { "initial_value": 12000000, "final_value": 12000000, "item_property": "impact_force" },
+    { "initial_value": 2.4, "final_value": 2.4, "item_property": "weapon_kickback" }
+  ]
+}
